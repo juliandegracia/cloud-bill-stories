@@ -18,7 +18,7 @@ Lectura FinOps de los anuncios de re:Invent 2026: disponibilidad, gobierno y cos
 
 | Post | Carpeta |
 | --- | --- |
-| TRIM llega a EBS: deja de pagar snapshots por bloques que ya borraste *(próximamente)* | [`reinvent-2026/ebs-trim/`](reinvent-2026/ebs-trim/) (laboratorio) |
+| [TRIM llega a EBS: deja de pagar snapshots por bloques que ya borraste](https://dev.to/juliandegracia/trim-llega-a-ebs-deja-de-pagar-snapshots-por-bloques-que-ya-borraste-con-laboratorio-reinvent-3i14) | [`reinvent-2026/ebs-trim/`](reinvent-2026/ebs-trim/) (laboratorio) |
 | EBS Multi-AZ volumes: resiliencia de serie, coste a decidir *(próximamente)* | — |
 
 Cada carpeta contiene lo necesario para reproducir el análisis del post en tu propia cuenta. Ejecuta los scripts con credenciales de solo lectura y revisa la salida antes de aplicar ningún cambio. Los precios que aparecen son referencias on-demand de eu-west-1; verifícalos en la [calculadora de AWS](https://calculator.aws/).

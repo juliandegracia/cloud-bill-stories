@@ -1,6 +1,6 @@
 # Lab: ¿cuánto adelgaza un snapshot de EBS con TRIM? (re:Invent 2026)
 
-Laboratorio del post *"TRIM llega a EBS: deja de pagar snapshots por bloques que ya borraste"* (serie Cloud Bill Stories, categoría re:Invent 2026).
+Laboratorio del post [*"TRIM llega a EBS: deja de pagar snapshots por bloques que ya borraste"*](https://dev.to/juliandegracia/trim-llega-a-ebs-deja-de-pagar-snapshots-por-bloques-que-ya-borraste-con-laboratorio-reinvent-3i14) (serie Cloud Bill Stories, categoría re:Invent 2026).
 
 ## Hipótesis
 
