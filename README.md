@@ -7,7 +7,7 @@ Scripts y consultas que acompañan a la serie [Cloud Bill Stories](https://dev.t
 | 1 | [El NAT Gateway que cobraba €850 al mes por no hacer nada](https://dev.to/juliandegracia/cloud-bill-stories-1-nat-gateway-que-cobraba-eu850-al-mes-por-no-hacer-nada-22m2) | [`01-nat-gateway/`](01-nat-gateway/) |
 | 2 | [CloudWatch es la fuga silenciosa de tu factura AWS](https://dev.to/juliandegracia/cloud-bill-stories-2-cloudwatch-es-la-fuga-silenciosa-de-tu-factura-aws-4jmf) | [`02-cloudwatch/`](02-cloudwatch/) |
 | 3 | [Lo que sobrevive al proyecto: snapshots, IPs y herramientas olvidadas](https://dev.to/juliandegracia/cloud-bill-stories-3-lo-que-sobrevive-al-proyecto-snapshots-ips-y-herramientas-olvidadas-3if1) | [`03-recursos-huerfanos/`](03-recursos-huerfanos/) |
-| 4 | El mes en que la factura bajó un 18,8% *(próximamente)* | [`04-verificar-ahorro/`](04-verificar-ahorro/) |
+| 4 | [El mes en que la factura bajó un 18,8% (y por qué no bastaba con eso)](https://dev.to/juliandegracia/cloud-bill-stories-4-el-mes-en-que-la-factura-bajo-un-188-y-por-que-no-bastaba-con-eso-32gg) | [`04-verificar-ahorro/`](04-verificar-ahorro/) |
 | 5 | Savings Plans que restan *(próximamente)* | [`05-savings-plans/`](05-savings-plans/) |
 | 6 | Tu no-prod cuesta más que tu producción *(próximamente)* | [`06-no-prod/`](06-no-prod/) |
 | 7 | El ahorro que espera una firma *(próximamente)* | [`07-decisiones/`](07-decisiones/) |
